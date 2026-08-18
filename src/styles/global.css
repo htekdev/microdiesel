@@ -10,11 +10,11 @@
   --color-navy-soft: #16263d;
   --color-navy-line: #1f3251;
 
-  --color-surface: #ffffff;
-  --color-surface-alt: #f5f7fa;
-  --color-text: #0e1a2b;
-  --color-text-muted: #56627a;
-  --color-border: #e3e7ee;
+  --color-surface: #0e1a2b;
+  --color-surface-alt: #16263d;
+  --color-text: #dde5f0;
+  --color-text-muted: #8896ab;
+  --color-border: #1f3251;
 
   --font-display: "Montserrat", system-ui, -apple-system, sans-serif;
   --font-body: "Inter", system-ui, -apple-system, sans-serif;
@@ -30,11 +30,11 @@
   body { background: var(--color-surface); }
   h1, h2, h3, h4, h5 {
     font-family: var(--font-display);
-    color: var(--color-navy);
+    color: #ffffff;
     letter-spacing: -0.01em;
     font-weight: 700;
   }
-  a { color: var(--color-mj-green-dark); }
+  a { color: var(--color-mj-green-light); }
   a:hover { color: var(--color-mj-green); }
 }
 
@@ -58,6 +58,6 @@
 
   .eyebrow {
     @apply text-xs font-bold tracking-[0.2em] uppercase;
-    color: var(--color-mj-green-dark);
+    color: var(--color-mj-green-light);
   }
 }
